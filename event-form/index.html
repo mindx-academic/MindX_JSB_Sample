@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký Sự Kiện Mô Phỏng - MindX</title>
+    <!-- CSS File -->
+    <link href="style.css" rel="stylesheet">
+    <!-- Font chữ Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="form-container">
+        <!-- Logo và Tiêu đề -->
+        <div class="form-header">
+            <h1 class="form-title">Đăng ký tham gia sự kiện mô phỏng</h1>
+            <p class="form-disclaimer">
+                ⚠️ Lưu ý: Form đăng ký sự kiện giả lập. Vui lòng CHỈ sử dụng thông tin và Email Demo.
+            </p>
+        </div>
+
+        <!-- Form nhập liệu -->
+        <!-- Action tĩnh, không gửi đi đâu cả -->
+        <form action="#" method="get">
+            
+            <!-- Họ Tên -->
+            <div class="input-group">
+                <label for="fullName">Họ và Tên (Demo)</label>
+                <input type="text" id="fullName" name="fullName" placeholder="VD: Nguyễn Văn A">
+            </div>
+
+            <!-- Email Demo -->
+            <div class="input-group">
+                <label for="demoEmail">Email Demo</label>
+                <input type="email" id="demoEmail" name="demoEmail" placeholder="VD: demo@example.com">
+            </div>
+
+            <!-- Khối/Lớp (Select) -->
+            <div class="input-group">
+                <label for="grade">Khối/Lớp</label>
+                <select id="grade" name="grade">
+                    <option value="" disabled selected>-- Chọn khối lớp --</option>
+                    <option value="6">Lớp 6</option>
+                    <option value="7">Lớp 7</option>
+                    <option value="8">Lớp 8</option>
+                    <option value="9">Lớp 9</option>
+                </select>
+            </div>
+
+            <!-- Hình thức tham gia (Radio) -->
+            <div class="input-group">
+                <label>Hình thức tham gia sự kiện</label>
+                <div class="radio-group">
+                    <label class="radio-label">
+                        <input type="radio" name="mode" value="online" checked>
+                        Tham gia Online
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="mode" value="offline">
+                        Tham gia Offline
+                    </label>
+                </div>
+            </div>
+
+            <!-- Ghi chú (Textarea) -->
+            <div class="input-group">
+                <label for="notes">Ghi chú thêm (Không bắt buộc)</label>
+                <textarea id="notes" name="notes" rows="3" placeholder="Nhập câu hỏi hoặc yêu cầu hỗ trợ (Demo)..."></textarea>
+            </div>
+
+            <!-- Đồng ý nhận tin (Checkbox) -->
+            <div class="checkbox-group">
+                <input type="checkbox" id="newsletter" name="newsletter">
+                <label for="newsletter">Tôi đồng ý nhận thông báo về các sự kiện công nghệ mô phỏng tiếp theo.</label>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="submit-btn">Đăng ký tham gia</button>
+        </form>
+    </div>
+
+</body>
+</html>

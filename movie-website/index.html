@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindX Cinema & Entertainment</title>
+    <!-- Sử dụng Bootstrap 5 (Buổi 6-7) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font chữ (Inter/Be Vietnam Pro) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- CSS tùy chỉnh đè lên Bootstrap -->
+    <link href="style.css" rel="stylesheet">
+</head>
+<body class="bg-dark text-white">
+
+    <!-- =====================================
+         NAVBAR (BOOTSTRAP COMPONENT) 
+         ===================================== -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary">
+        <div class="container">
+            <a class="navbar-brand text-primary-custom fw-bold fs-3" href="#">MindX Cinema</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Trang chủ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Lịch Chiếu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Sự Kiện</a>
+                    </li>
+                </ul>
+                <div class="d-flex">
+                    <!-- Nút Contact tĩnh, thay thế cho Sign In -->
+                    <a href="#" class="btn btn-outline-custom">Liên Hệ / Join Club</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- =====================================
+         HERO SECTION (BANNER) 
+         ===================================== -->
+    <section class="hero-section text-center text-md-start d-flex align-items-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8 col-lg-6">
+                    <span class="badge bg-custom mb-3 p-2">Phim Bom Tấn Mới</span>
+                    <h1 class="display-4 fw-bold mb-4">HÀNH TRÌNH KHÁM PHÁ VŨ TRỤ KỲ BÍ</h1>
+                    <p class="lead mb-4 text-light opacity-75">
+                        Bộ phim phiêu lưu giả tưởng với kỹ xảo ấn tượng nhất năm nay đã chính thức cập bến các rạp chiếu phim của hệ thống.
+                    </p>
+                    <!-- Nút CTA -->
+                    <a href="#" class="btn btn-custom btn-lg me-2">Khám Phá Thêm / View Details</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================
+         BOOTSTRAP GRID: 3 MOVIE CARDS 
+         ===================================== -->
+    <section class="container py-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="fw-bold m-0">Đang Chiếu / Now Showing</h2>
+            <a href="#" class="text-custom text-decoration-none fw-semibold">Xem tất cả ></a>
+        </div>
+        
+        <div class="row g-4">
+            <!-- Card 1 -->
+            <div class="col-md-4">
+                <div class="card h-100 bg-secondary-custom text-white border-0 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=800&auto=format&fit=crop" class="card-img-top" alt="Movie Poster 1">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Điệp Vụ Bất Khả Thi: Sự Trở Lại</h5>
+                        <p class="card-text text-light opacity-75 small">Hành động, Kịch tính • 120 phút</p>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 pt-0">
+                        <a href="#" class="btn btn-custom w-100">Chi Tiết / Read More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-4">
+                <div class="card h-100 bg-secondary-custom text-white border-0 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?q=80&w=800&auto=format&fit=crop" class="card-img-top" alt="Movie Poster 2">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Cuộc Chiến Giữa Các Vì Sao</h5>
+                        <p class="card-text text-light opacity-75 small">Viễn tưởng, Phiêu lưu • 145 phút</p>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 pt-0">
+                        <a href="#" class="btn btn-custom w-100">Chi Tiết / Read More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-md-4">
+                <div class="card h-100 bg-secondary-custom text-white border-0 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?q=80&w=800&auto=format&fit=crop" class="card-img-top" alt="Movie Poster 3">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Kẻ Đánh Cắp Thời Gian</h5>
+                        <p class="card-text text-light opacity-75 small">Hài hước, Gia đình • 110 phút</p>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 pt-0">
+                        <a href="#" class="btn btn-custom w-100">Chi Tiết / Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================
+         FOOTER 
+         ===================================== -->
+    <footer class="bg-dark border-top border-secondary py-5 mt-5">
+        <div class="container text-center">
+            <h4 class="text-primary-custom fw-bold mb-3">MindX Cinema</h4>
+            <p class="text-light opacity-75 mb-0">Địa chỉ: Khu đô thị công nghệ mô phỏng, Việt Nam</p>
+            <p class="text-light opacity-75 small mt-2">&copy; 2026 MindX Entertainment. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS (chỉ phục vụ responsive navbar collapse) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

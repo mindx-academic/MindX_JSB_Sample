@@ -1,0 +1,147 @@
+/* Đặt lại mặc định cơ bản */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #F9FAFB; /* Nền xám nhạt (Light theme) */
+    color: #121212;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Container chính của Form (Card) */
+.form-container {
+    background-color: #FFFFFF;
+    width: 100%;
+    max-width: 500px;
+    padding: 32px;
+    border-radius: 16px; /* Bo góc 16px theo MindX guidelines */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05); /* Bóng mờ hiện đại */
+}
+
+/* Phần Tiêu đề */
+.form-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.form-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1B35F5; /* MindX Blue */
+    margin-bottom: 8px;
+}
+
+.form-disclaimer {
+    font-size: 13px;
+    color: #DC2626; /* Màu đỏ cảnh báo giả lập */
+    background-color: #FEF2F2;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #FCA5A5;
+}
+
+/* Khối Input */
+.input-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Label (Nhãn) */
+.input-group label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #374151;
+}
+
+/* CSS cho thẻ input, select, textarea */
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    padding: 12px 14px;
+    border: 1px solid #D1D5DB; /* Viền xám nhạt */
+    border-radius: 8px; /* Bo góc input */
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* Placeholder */
+input::placeholder,
+textarea::placeholder {
+    color: #9CA3AF;
+}
+
+/* Hiệu ứng Focus (Khi click vào) */
+input[type="text"]:focus,
+input[type="email"]:focus,
+select:focus,
+textarea:focus {
+    border-color: #1B35F5;
+    box-shadow: 0 0 0 3px rgba(27, 53, 245, 0.2); /* Viền sáng màu MindX Blue */
+}
+
+/* CSS cho Radio Button Group */
+.radio-group {
+    display: flex;
+    gap: 20px;
+    margin-top: 4px;
+}
+
+.radio-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 400 !important;
+    cursor: pointer;
+}
+
+/* CSS cho Checkbox */
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.checkbox-group label {
+    font-size: 13px;
+    color: #4B5563;
+    cursor: pointer;
+}
+
+.checkbox-group input[type="checkbox"] {
+    margin-top: 3px;
+    cursor: pointer;
+}
+
+/* CSS cho nút Submit */
+.submit-btn {
+    width: 100%;
+    background-color: #1B35F5; /* MindX Blue */
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 14px;
+    border: none;
+    border-radius: 10px; /* Bo góc 10px theo guideline button */
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #152bb5; /* Xanh đậm hơn khi hover */
+}

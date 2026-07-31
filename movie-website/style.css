@@ -1,0 +1,101 @@
+/* ==========================================
+   BIẾN MÀU THEO MINDX DESIGN GUIDELINES 
+   ========================================== */
+:root {
+    --mx-bg-dark: #121212;
+    --mx-card-bg: #1F2937;
+    --mx-primary-accent: #FF7A00;
+    --mx-primary-hover: #E66A00;
+}
+
+body {
+    font-family: 'Inter', 'Be Vietnam Pro', sans-serif;
+    background-color: var(--mx-bg-dark) !important;
+}
+
+/* Custom Text Primary Color */
+.text-primary-custom {
+    color: var(--mx-primary-accent) !important;
+}
+
+/* Custom Background Color */
+.bg-secondary-custom {
+    background-color: var(--mx-card-bg) !important;
+}
+
+/* Nút CTA Chính (Primary) */
+.btn-custom {
+    background-color: var(--mx-primary-accent);
+    color: #121212 !important;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+    background-color: var(--mx-primary-hover);
+    transform: translateY(-2px);
+}
+
+/* Nút CTA Outline (Viền) */
+.btn-outline-custom {
+    border: 2px solid var(--mx-primary-accent);
+    color: var(--mx-primary-accent);
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 8px 16px;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-custom:hover {
+    background-color: var(--mx-primary-accent);
+    color: #121212 !important;
+}
+
+/* Custom thẻ Badge */
+.bg-custom {
+    background-color: var(--mx-primary-accent) !important;
+    color: #121212;
+}
+
+/* Text link cơ bản */
+.text-custom {
+    color: var(--mx-primary-accent);
+}
+.text-custom:hover {
+    color: var(--mx-primary-hover);
+}
+
+/* =====================================
+   HERO SECTION
+   ===================================== */
+.hero-section {
+    min-height: 500px;
+    background: linear-gradient(rgba(18, 18, 18, 0.8), rgba(18, 18, 18, 0.9)), 
+                url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1200&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    border-bottom: 1px solid #374151;
+}
+
+/* =====================================
+   CARDS 
+   ===================================== */
+.card {
+    border-radius: 16px !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5) !important;
+}
+
+.card-img-top {
+    height: 350px;
+    object-fit: cover;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+}
